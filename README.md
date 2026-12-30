@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon/play-store-icon-512.png" width="120" alt="Celestine FTP icon">
+  <img src="assets/icon/icon-circle.png" width="120" alt="Celestine FTP icon">
 </p>
 
 <h1 align="center">Celestine FTP</h1>
