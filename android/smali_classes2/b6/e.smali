@@ -1,0 +1,34 @@
+.class public abstract synthetic Lb6/e;
+.super Ljava/lang/Object;
+.source "r8-map-id-ce754a85ddadf7f4e2e2a4666bd50f40c359fd38024463b32f7b920876dfa6bd"
+
+
+# direct methods
+.method public static synthetic a(D)I
+    .locals 2
+
+    .line 1
+    invoke-static {p0, p1}, Ljava/lang/Double;->doubleToLongBits(D)J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide p0
+
+    .line 5
+    const/16 v0, 0x20
+
+    .line 6
+    .line 7
+    ushr-long v0, p0, v0
+
+    .line 8
+    .line 9
+    xor-long/2addr p0, v0
+
+    .line 10
+    long-to-int p0, p0
+
+    .line 11
+    return p0
+.end method

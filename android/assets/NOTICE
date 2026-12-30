@@ -1,0 +1,20 @@
+Celestine FTP (ftp.celestine.app)
+Modifications and branding: Copyright (c) 2026 viko
+
+The application code and branding in this build are licensed under the MIT License.
+See the LICENSE file for the full text.
+
+Third-party components remain under their respective licenses; this notice does not
+replace their license texts. Examples:
+- Apache MINA / Apache FTP Server: Apache License 2.0
+- AndroidX (annotation, room, work, etc.): Apache License 2.0
+- Room: Apache License 2.0
+- SLF4J: MIT License
+- OkHttp: Apache License 2.0
+- Kotlin/Stdlib: Apache License 2.0
+- Firebase / Google Play services: respective Apache/Google licenses
+- Google Mobile Ads SDK: Google Mobile Ads SDK terms
+- Picasso: Apache License 2.0
+
+The bundled Apache License 2.0 texts for AndroidX/Room are retained. If you redistribute
+this build, keep these notices and the third-party license texts.

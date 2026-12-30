@@ -1,0 +1,12 @@
+# Build artifacts
+target/
+*.apk
+*.exe
+*.idsig
+android/build/
+# Signing material — never commit
+*.keystore
+*.jks
+*.pass
+# Local payload copied in at build time
+windows-installer/payload.exe

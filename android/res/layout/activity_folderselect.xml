@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wififtpserver="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Button android:textColor="#ffffffff" android:id="@id/btnSelectFolder" android:background="#ff1e88e5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="Use this folder" android:layout_alignParentBottom="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/grdBreadcrumbs" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/grdFolders" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/btnSelectFolder" android:layout_below="@id/grdBreadcrumbs" />
+    </RelativeLayout>
+    <com.google.android.material.navigation.NavigationView android:layout_gravity="start" android:id="@id/nav_view" android:layout_width="wrap_content" android:layout_height="fill_parent" wififtpserver:menu="@menu/menu_drawer" />
+</androidx.drawerlayout.widget.DrawerLayout>

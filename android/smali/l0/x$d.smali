@@ -1,0 +1,96 @@
+.class final Ll0/x$d;
+.super Lt7/o;
+.source "r8-map-id-ce754a85ddadf7f4e2e2a4666bd50f40c359fd38024463b32f7b920876dfa6bd"
+
+# interfaces
+.implements Ls7/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ll0/x;-><init>(Li7/i;Ljava/io/File;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic k:Ll0/x;
+
+
+# direct methods
+.method constructor <init>(Ll0/x;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ll0/x$d;->k:Ll0/x;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lt7/o;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ll0/f0;
+    .locals 3
+
+    .line 1
+    sget-object v0, Ll0/f0;->b:Ll0/f0$a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ll0/f0$a;->d()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Ll0/x$d$a;
+
+    .line 7
+    .line 8
+    iget-object v2, p0, Ll0/x$d;->k:Ll0/x;
+
+    .line 9
+    .line 10
+    invoke-direct {v1, v2}, Ll0/x$d$a;-><init>(Ll0/x;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Ll0/f0$a;->a(Ls7/a;)Ll0/f0;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
+.end method
+
+.method public bridge synthetic b()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Ll0/x$d;->a()Ll0/f0;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

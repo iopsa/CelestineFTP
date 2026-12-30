@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pref_mount_point_values">
+        <item>4</item>
+    </string-array>
+    <string-array name="pref_mount_points">
+        <item>自定义文件夹</item>
+    </string-array>
+    <string-array name="pref_theme">
+        <item>光</item>
+        <item>黑暗的</item>
+        <item>系统</item>
+    </string-array>
+    <string-array name="pref_theme_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

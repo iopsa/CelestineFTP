@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Celestine FTP "Orbit Arrow": planet + star (Celestine) with an orbit ring
+     ending in an arrowhead and a satellite dot (file transfer).
+     All artwork sits inside the 66dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- tiny stars -->
+    <path android:pathData="M35.00,29.30L35.34,30.66L36.70,31.00L35.34,31.34L35.00,32.70L34.66,31.34L33.30,31.00L34.66,30.66Z" android:fillColor="#B3FFFFFF" />
+    <path android:pathData="M73.00,30.60L73.28,31.72L74.40,32.00L73.28,32.28L73.00,33.40L72.72,32.28L71.60,32.00L72.72,31.72Z" android:fillColor="#99FFFFFF" />
+    <path android:pathData="M71.00,73.40L71.32,74.68L72.60,75.00L71.32,75.32L71.00,76.60L70.68,75.32L69.40,75.00L70.68,74.68Z" android:fillColor="#A6FFFFFF" />
+    <path android:pathData="M37.00,72.70L37.26,73.74L38.30,74.00L37.26,74.26L37.00,75.30L36.74,74.26L35.70,74.00L36.74,73.74Z" android:fillColor="#8CFFFFFF" />
+    <!-- orbit ring, back half -->
+    <group android:rotation="-18" android:pivotX="54" android:pivotY="54">
+        <path
+            android:pathData="M28,54a26,10.5 0,1 0,52 0a26,10.5 0,1 0,-52 0z"
+            android:fillColor="#00000000"
+            android:strokeWidth="2.2"
+            android:strokeColor="#FFFFFF" />
+    </group>
+    <!-- planet -->
+    <path android:pathData="M39.5,54a14.5,14.5 0,1 0,29 0a14.5,14.5 0,1 0,-29 0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="42"
+                android:startY="42"
+                android:endX="66"
+                android:endY="66"
+                android:type="linear">
+                <item android:offset="0" android:color="#B8ECFF" />
+                <item android:offset="1" android:color="#4FB8F5" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- star -->
+    <path
+        android:pathData="M54.00,45.50L55.68,52.32L62.50,54.00L55.68,55.68L54.00,62.50L52.32,55.68L45.50,54.00L52.32,52.32Z"
+        android:fillColor="#FFFFFF" />
+    <!-- orbit ring, front arc over the planet -->
+    <group android:rotation="-18" android:pivotX="54" android:pivotY="54">
+        <path
+            android:pathData="M28,54a26,10.5 0,0 0,52 0"
+            android:fillColor="#00000000"
+            android:strokeWidth="2.2"
+            android:strokeColor="#FFFFFF" />
+    </group>
+    <!-- satellite dot -->
+    <path
+        android:pathData="M28.8,48a2.2,2.2 0,1 0,4.4 0a2.2,2.2 0,1 0,-4.4 0z"
+        android:fillColor="#FFCF5C" />
+    <!-- orbit arrowhead -->
+    <path
+        android:pathData="M80.50,57.50L73.89,53.65L81.01,49.87Z"
+        android:fillColor="#FFCF5C" />
+</vector>

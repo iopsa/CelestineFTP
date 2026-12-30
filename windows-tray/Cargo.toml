@@ -1,0 +1,12 @@
+[package]
+name = "celestine-ftp-tray"
+version = "0.1.0"
+edition = "2021"
+description = "Celestine FTP companion tray app for Windows: auto-discovers the phone FTP server on the LAN and opens it in File Explorer."
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

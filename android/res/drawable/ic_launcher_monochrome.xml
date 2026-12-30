@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon (Android 13+) single-colour version: ring, star, dot and arrowhead. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:rotation="-18" android:pivotX="54" android:pivotY="54">
+        <path
+            android:pathData="M28,54a26,10.5 0,1 0,52 0a26,10.5 0,1 0,-52 0z"
+            android:fillColor="#00000000"
+            android:strokeWidth="2.6"
+            android:strokeColor="#000000" />
+    </group>
+    <path
+        android:pathData="M39.5,54a14.5,14.5 0,1 0,29 0a14.5,14.5 0,1 0,-29 0z"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.2"
+        android:strokeColor="#000000" />
+    <path
+        android:pathData="M54.00,45.50L55.68,52.32L62.50,54.00L55.68,55.68L54.00,62.50L52.32,55.68L45.50,54.00L52.32,52.32Z"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M28.8,48a2.2,2.2 0,1 0,4.4 0a2.2,2.2 0,1 0,-4.4 0z"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M80.50,57.50L73.89,53.65L81.01,49.87Z"
+        android:fillColor="#000000" />
+</vector>
