@@ -14,7 +14,10 @@
         <item name="actionBarPopupTheme">@style/ThemeOverlay.AppCompat.Light</item>
         <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
         <item name="actionBarWidgetTheme">@null</item>
-        <item name="colorPrimary">@color/primary_material_dark</item>
+        <item name="colorPrimary">@color/cel_accent</item>
+        <item name="android:windowBackground">@color/cel_bg</item>
+        <item name="android:statusBarColor">@color/cel_bg</item>
+        <item name="android:navigationBarColor">@color/cel_bg</item>
         <item name="colorPrimaryDark">@color/primary_dark_material_dark</item>
         <item name="listChoiceBackgroundIndicator">@drawable/abc_list_selector_holo_dark</item>
     </style>
@@ -3491,5 +3494,15 @@
     </style>
     <style name="Widget.Support.CoordinatorLayout" parent="@android:style/Widget">
         <item name="statusBarBackground">#ff000000</item>
+    </style>
+    <style name="CelTheme" parent="@style/Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cel_accent</item>
+        <item name="colorAccent">@color/cel_accent</item>
+        <item name="android:colorAccent">@color/cel_accent</item>
+        <item name="android:textColorPrimary">@color/cel_text</item>
+        <item name="android:textColorSecondary">@color/cel_muted</item>
+        <item name="android:windowBackground">@color/cel_bg</item>
+        <item name="android:statusBarColor">@color/cel_bg</item>
+        <item name="android:navigationBarColor">@color/cel_bg</item>
     </style>
 </resources>

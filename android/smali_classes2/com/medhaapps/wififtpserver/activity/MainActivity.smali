@@ -2191,6 +2191,8 @@
     .line 183
     .line 184
     :cond_4
+    iget-boolean v0, p0, Lcom/medhaapps/wififtpserver/activity/MainActivity;->K:Z
+    invoke-static {p0, v0}, Lcom/medhaapps/wififtpserver/update/DesignHelper;->sync(Landroid/app/Activity;Z)V
     return-void
 
     .line 185
@@ -2239,6 +2241,8 @@
     .line 207
     .line 208
     .line 209
+    iget-boolean v0, p0, Lcom/medhaapps/wififtpserver/activity/MainActivity;->K:Z
+    invoke-static {p0, v0}, Lcom/medhaapps/wififtpserver/update/DesignHelper;->sync(Landroid/app/Activity;Z)V
     return-void
 .end method
 
@@ -3186,7 +3190,7 @@
 
     .line 105
     .line 106
-    const-string p3, "0"
+    const-string p3, ""
 
     .line 107
     .line 108
@@ -3322,7 +3326,7 @@
 
     .line 11
     .line 12
-    const-string v1, "0"
+    const-string v1, ""
 
     .line 13
     .line 14
@@ -3381,6 +3385,7 @@
     .line 41
     .line 42
     invoke-direct {p0}, Lcom/medhaapps/wififtpserver/activity/MainActivity;->s0()V
+    invoke-static {p0}, Lcom/medhaapps/wififtpserver/update/DesignHelper;->install(Landroid/app/Activity;)V
 
     .line 43
     .line 44

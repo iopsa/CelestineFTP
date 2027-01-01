@@ -79,6 +79,7 @@
     .line 1
     invoke-super {p0}, Landroid/app/Application;->onCreate()V
 
+    invoke-static {p0}, Lcom/medhaapps/wififtpserver/update/ThemeHelper;->applyStored(Landroid/content/Context;)V
     invoke-static {p0}, Lcom/medhaapps/wififtpserver/tile/CrashLogger;->install(Landroid/content/Context;)V
 
     .line 2

@@ -39,7 +39,7 @@
 
     .line 9
     .line 10
-    const-string v1, "0"
+    const-string v1, ""
 
     .line 11
     .line 12
@@ -122,5 +122,13 @@
     .line 52
     .line 53
     .line 54
+    return-void
+.end method
+
+.method public celBack(Landroid/view/View;)V
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
     return-void
 .end method

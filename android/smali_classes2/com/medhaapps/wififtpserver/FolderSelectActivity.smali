@@ -807,7 +807,7 @@
 
     .line 11
     .line 12
-    const-string v1, "0"
+    const-string v1, ""
 
     .line 13
     .line 14

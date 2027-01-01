@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingTop="2dp"
+    android:paddingBottom="16dp">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp">
+        <LinearLayout
+            android:id="@+id/themeCardLight"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginRight="8dp"
+            android:padding="12dp"
+            android:background="@drawable/theme_card_unselected"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Light theme">
+            <FrameLayout
+                android:layout_width="fill_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/theme_mini_light">
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="center_horizontal|top"
+                    android:layout_marginTop="12dp"
+                    android:src="@mipmap/ic_launcher_round"
+                    android:contentDescription="@null" />
+                <View
+                    android:layout_width="56dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center_horizontal|bottom"
+                    android:layout_marginBottom="28dp"
+                    android:background="@drawable/theme_mini_toggle" />
+                <View
+                    android:layout_width="64dp"
+                    android:layout_height="6dp"
+                    android:layout_gravity="center_horizontal|bottom"
+                    android:layout_marginBottom="12dp"
+                    android:background="#D8DEE6" />
+                <TextView
+                    android:id="@+id/themeCheckLight"
+                    android:text="✓"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#1287D8"
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right|top"
+                    android:layout_marginRight="8dp"
+                    android:layout_marginTop="4dp" />
+            </FrameLayout>
+            <TextView
+                android:id="@+id/themeLabelLight"
+                android:text="Light"
+                android:textSize="15sp"
+                android:textColor="@color/cel_text"
+                android:gravity="center"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/themeCardDark"
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="8dp"
+            android:padding="12dp"
+            android:background="@drawable/theme_card_unselected"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Dark theme">
+            <FrameLayout
+                android:layout_width="fill_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/theme_mini_dark">
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="center_horizontal|top"
+                    android:layout_marginTop="12dp"
+                    android:src="@mipmap/ic_launcher_round"
+                    android:contentDescription="@null" />
+                <View
+                    android:layout_width="56dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center_horizontal|bottom"
+                    android:layout_marginBottom="28dp"
+                    android:background="@drawable/theme_mini_toggle" />
+                <View
+                    android:layout_width="64dp"
+                    android:layout_height="6dp"
+                    android:layout_gravity="center_horizontal|bottom"
+                    android:layout_marginBottom="12dp"
+                    android:background="#34343C" />
+                <TextView
+                    android:id="@+id/themeCheckDark"
+                    android:text="✓"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#1287D8"
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right|top"
+                    android:layout_marginRight="8dp"
+                    android:layout_marginTop="4dp" />
+            </FrameLayout>
+            <TextView
+                android:id="@+id/themeLabelDark"
+                android:text="Dark"
+                android:textSize="15sp"
+                android:textColor="@color/cel_text"
+                android:gravity="center"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

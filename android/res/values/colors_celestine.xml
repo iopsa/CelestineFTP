@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cel_bg">#FFFFFF</color>
+    <color name="cel_surface">#F2F4F7</color>
+    <color name="cel_text">#14181D</color>
+    <color name="cel_muted">#5A6572</color>
+    <color name="cel_border">#D8DEE6</color>
+    <color name="cel_accent">#1287D8</color>
+    <color name="cel_on_accent">#FFFFFF</color>
+    <color name="cel_toggle_off">#D8DEE6</color>
+    <color name="cel_knob">#FFFFFF</color>
+</resources>
